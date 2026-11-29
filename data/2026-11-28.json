@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-29 16:25",
+  "summary": {
+    "total": 0,
+    "new_lead": 0,
+    "mql": 0,
+    "sql": 0,
+    "won": 0,
+    "lost_before_mql": 0,
+    "sales_lost": 0,
+    "lost_total": 0
+  },
+  "active_sdrs": 0,
+  "sdr_data": [],
+  "lost_reasons": [],
+  "conversions": {
+    "total_leads": 2006,
+    "total_mql": 682,
+    "lead_mql": "682/2006 (34%)",
+    "lead_mql_num": 682,
+    "lead_mql_denom": 2006,
+    "mql_sql": "415/682 (61%)",
+    "mql_sql_num": 415,
+    "mql_sql_denom": 682,
+    "lead_sql": "415/2006 (21%)",
+    "lead_sql_num": 415,
+    "lead_sql_denom": 2006
+  }
+}
