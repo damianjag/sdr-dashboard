@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-30 20:24",
+  "summary": {
+    "total": 2,
+    "new_lead": 2,
+    "mql": 0,
+    "sql": 0,
+    "won": 0,
+    "lost_before_mql": 0,
+    "sales_lost": 0,
+    "lost_total": 0
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 1,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - Lena Lighting [PL] - 2026-11-29",
+          "current_stage": "SDR Call Scheduled",
+          "stage_changes": [
+            "New Lead"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 638,
+        "total_mql": 219,
+        "lead_mql": "219/638 (34%)",
+        "lead_mql_num": 219,
+        "lead_mql_denom": 638,
+        "mql_sql": "133/219 (61%)",
+        "mql_sql_num": 133,
+        "mql_sql_denom": 219,
+        "lead_sql": "133/638 (21%)",
+        "lead_sql_num": 133,
+        "lead_sql_denom": 638
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 1,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - Lukasz Wyporek  [MARKET CODE] - 2026-11-29",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "New Lead"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 314,
+        "total_mql": 126,
+        "lead_mql": "126/314 (40%)",
+        "lead_mql_num": 126,
+        "lead_mql_denom": 314,
+        "mql_sql": "84/126 (67%)",
+        "mql_sql_num": 84,
+        "mql_sql_denom": 126,
+        "lead_sql": "84/314 (27%)",
+        "lead_sql_num": 84,
+        "lead_sql_denom": 314
+      }
+    }
+  ],
+  "lost_reasons": [],
+  "conversions": {
+    "total_leads": 2019,
+    "total_mql": 687,
+    "lead_mql": "687/2019 (34%)",
+    "lead_mql_num": 687,
+    "lead_mql_denom": 2019,
+    "mql_sql": "418/687 (61%)",
+    "mql_sql_num": 418,
+    "mql_sql_denom": 687,
+    "lead_sql": "418/2019 (21%)",
+    "lead_sql_num": 418,
+    "lead_sql_denom": 2019
+  }
+}
