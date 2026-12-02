@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-02 04:47",
+  "summary": {
+    "total": 19,
+    "new_lead": 9,
+    "mql": 5,
+    "sql": 3,
+    "won": 2,
+    "lost_before_mql": 1,
+    "sales_lost": 1,
+    "lost_total": 2
+  },
+  "active_sdrs": 3,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 11,
+        "new_lead": 4,
+        "mql": 3,
+        "sql": 3,
+        "won": 1,
+        "lost_before_mql": 1,
+        "sales_lost": 0,
+        "lost_total": 1
+      },
+      "deals": [
+        {
+          "name": "SDR - Touchincentive [NL] - 2026-12-01",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - houseofvelva.com [MARKET CODE] - 2026-12-01",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - E.Leclerc [PL] - 2026-11-25",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - sbmarketing [PL] - 2026-12-01",
+          "current_stage": "New Lead",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - Dr Lucas [PL] - 2026-12-01",
+          "current_stage": "New Lead",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - Empasa [DE] - Buyer Intent - 2026-11-19",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - kanu25 [DE] - 2026-11-19",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Roper [DE] - 2026-11-26",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Ecanis [DE] - 2026-11-27",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - leventis [NL] - 2026-11-05",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - deante [PL] - 2026-11-18",
+          "current_stage": "Sales Won",
+          "stage_changes": [
+            "Sales Won"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - kanu25 [DE] - 2026-11-19",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "to nie dla nich - mają za mało produktów i ciężko porównywalnych"
+        }
+      ],
+      "conversions": {
+        "total_leads": 645,
+        "total_mql": 225,
+        "lead_mql": "225/645 (35%)",
+        "lead_mql_num": 225,
+        "lead_mql_denom": 645,
+        "mql_sql": "140/225 (62%)",
+        "mql_sql_num": 140,
+        "mql_sql_denom": 225,
+        "lead_sql": "140/645 (22%)",
+        "lead_sql_num": 140,
+        "lead_sql_denom": 645
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 5,
+        "new_lead": 3,
+        "mql": 2,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 1,
+        "lost_total": 1
+      },
+      "deals": [
+        {
+          "name": "SDR - Linbox <sklep@linbox.pl> - 2026-12-01",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - ocalonelapki [PL] - 2026-11-20",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - mxlife [PL] - 2026-12-01",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Tezeusz [PL] - 2026-10-30",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - perun.pl [MARKET CODE] - 2026-12-01",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - Tezeusz [PL] - 2026-10-30",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Price Too High",
+          "lost_description": "za drogo, skala produktów ogromna, nie mogą z niej zejść a budżety pow. 10 k to jest dla nich za dużo"
+        }
+      ],
+      "conversions": {
+        "total_leads": 319,
+        "total_mql": 134,
+        "lead_mql": "134/319 (42%)",
+        "lead_mql_num": 134,
+        "lead_mql_denom": 319,
+        "mql_sql": "88/134 (66%)",
+        "mql_sql_num": 88,
+        "mql_sql_denom": 134,
+        "lead_sql": "88/319 (28%)",
+        "lead_sql_num": 88,
+        "lead_sql_denom": 319
+      }
+    },
+    {
+      "name": "Igor Sapritonow",
+      "stats": {
+        "total": 3,
+        "new_lead": 2,
+        "mql": 0,
+        "sql": 0,
+        "won": 1,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - aymaactive.com [MARKET CODE] - 2026-12-01",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - eluno24.de [MARKET CODE] - 2026-12-01",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - stavmat [CZ] - 2026-10-02",
+          "current_stage": "Sales Won",
+          "stage_changes": [
+            "Sales Won"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 519,
+        "total_mql": 156,
+        "lead_mql": "156/519 (30%)",
+        "lead_mql_num": 156,
+        "lead_mql_denom": 519,
+        "mql_sql": "87/156 (56%)",
+        "mql_sql_num": 87,
+        "mql_sql_denom": 156,
+        "lead_sql": "87/519 (17%)",
+        "lead_sql_num": 87,
+        "lead_sql_denom": 519
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Was Only Checking",
+      "count": 1
+    },
+    {
+      "reason": "Price Too High",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2035,
+    "total_mql": 710,
+    "lead_mql": "710/2035 (35%)",
+    "lead_mql_num": 710,
+    "lead_mql_denom": 2035,
+    "mql_sql": "437/710 (62%)",
+    "mql_sql_num": 437,
+    "mql_sql_denom": 710,
+    "lead_sql": "437/2035 (21%)",
+    "lead_sql_num": 437,
+    "lead_sql_denom": 2035
+  }
+}
