@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-05 16:29",
+  "summary": {
+    "total": 25,
+    "new_lead": 6,
+    "mql": 2,
+    "sql": 3,
+    "won": 0,
+    "lost_before_mql": 7,
+    "sales_lost": 1,
+    "lost_total": 8
+  },
+  "active_sdrs": 3,
+  "sdr_data": [
+    {
+      "name": "Igor Sapritonow",
+      "stats": {
+        "total": 10,
+        "new_lead": 3,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 2,
+        "sales_lost": 0,
+        "lost_total": 2
+      },
+      "deals": [
+        {
+          "name": "SDR - biurozoomi24@gmail.com [MARKET CODE] - 2026-12-02",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - muchacomics.com [MARKET CODE] - 2026-12-01",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - aqua-saar.de [DE] - 2026-12-04",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - bag-selection.ch [MARKET CODE] - 2026-12-04",
+          "current_stage": "New Lead",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - led.nl [MARKET CODE] - 2026-12-03",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - diaderma.de [DE] - 2026-12-03",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - xox.de [MARKET CODE] - 2026-12-03",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - privlacvlasim.cz [MARKET CODE] - 2026-12-03",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - mthmed.de [MARKET CODE] - 2026-12-04",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "New Lead",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - kupmi.shop [MARKET CODE] - 2026-12-02",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - privlacvlasim.cz [MARKET CODE] - 2026-12-03",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "No Business Need",
+          "lost_description": "no on musi zobaczyc raport, ale ja sie pytam czy jest potrzebna na price monitoring yhym, on musi isc na meeting zaraz, to w takim razie kiedy moge do pana znowu zadzwonic, musze miec troche free time"
+        },
+        {
+          "name": "SDR - mthmed.de [MARKET CODE] - 2026-12-04",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "No Business Need",
+          "lost_description": "to są ich resellery i nie mogą im narzucać cen"
+        }
+      ],
+      "conversions": {
+        "total_leads": 533,
+        "total_mql": 160,
+        "lead_mql": "160/533 (30%)",
+        "lead_mql_num": 160,
+        "lead_mql_denom": 533,
+        "mql_sql": "90/160 (56%)",
+        "mql_sql_num": 90,
+        "mql_sql_denom": 160,
+        "lead_sql": "90/533 (17%)",
+        "lead_sql_num": 90,
+        "lead_sql_denom": 533
+      }
+    },
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 9,
+        "new_lead": 2,
+        "mql": 1,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 4,
+        "sales_lost": 0,
+        "lost_total": 4
+      },
+      "deals": [
+        {
+          "name": "SDR - Wydawnictwo SBM  [PL] - 2026-12-02",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Dr Lucas [PL] - 2026-12-01",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - L&T  DE] - 2026-12-04",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - afgmarket [PL] - 2026-12-01",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - <info@vermessen24.de> - 2026-12-04",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "New Lead",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - behangwebshop.nl [MARKET CODE] - 2026-12-03",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Kugellager-Express GmbH [DE] - 2026-11-26",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Derma Space [DK] - 2026-11-30",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - organic human rituals - 2026-11-30",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - <info@vermessen24.de> - 2026-12-04",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "chciał ponarzekać"
+        },
+        {
+          "name": "SDR - behangwebshop.nl [MARKET CODE] - 2026-12-03",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "rzuca słuchawką"
+        },
+        {
+          "name": "SDR - Derma Space [DK] - 2026-11-30",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - organic human rituals - 2026-11-30",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 657,
+        "total_mql": 230,
+        "lead_mql": "230/657 (35%)",
+        "lead_mql_num": 230,
+        "lead_mql_denom": 657,
+        "mql_sql": "143/230 (62%)",
+        "mql_sql_num": 143,
+        "mql_sql_denom": 230,
+        "lead_sql": "143/657 (22%)",
+        "lead_sql_num": 143,
+        "lead_sql_denom": 657
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 6,
+        "new_lead": 1,
+        "mql": 1,
+        "sql": 2,
+        "won": 0,
+        "lost_before_mql": 1,
+        "sales_lost": 1,
+        "lost_total": 2
+      },
+      "deals": [
+        {
+          "name": "SDR - Garett [PL] - 2026-12-04",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - arka-bojanowo.pl [MARKET CODE] - 2026-12-02",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - 4fizjo [PL] - 2026-11-25",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Abisal [PL] - 2026-12-02",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - agd.expert [MARKET CODE] - 2026-12-03",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - novumbhp [Pl] - 2026-11-20",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - agd.expert [MARKET CODE] - 2026-12-03",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Competition",
+          "lost_description": "odebrał z komórki - on się tym nie zajmuje, wszedł sobie w raport ale przesłał to do szefostwa - Paweł jest za to odpowiedzialny, a po rozmowie z Pawłem wiem ze nie są zainteresowani bo korzystają z liveprice "
+        },
+        {
+          "name": "SDR - novumbhp [Pl] - 2026-11-20",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Nie doszło do spotkania, napisał maila, że sobie to przemyślał i rezygnuje - na pytanie o powód już nie odpisał "
+        }
+      ],
+      "conversions": {
+        "total_leads": 336,
+        "total_mql": 136,
+        "lead_mql": "136/336 (40%)",
+        "lead_mql_num": 136,
+        "lead_mql_denom": 336,
+        "mql_sql": "92/136 (68%)",
+        "mql_sql_num": 92,
+        "mql_sql_denom": 136,
+        "lead_sql": "92/336 (27%)",
+        "lead_sql_num": 92,
+        "lead_sql_denom": 336
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Was Only Checking",
+      "count": 3
+    },
+    {
+      "reason": "No Business Need",
+      "count": 2
+    },
+    {
+      "reason": "Not Responding",
+      "count": 2
+    },
+    {
+      "reason": "Competition",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2080,
+    "total_mql": 720,
+    "lead_mql": "720/2080 (35%)",
+    "lead_mql_num": 720,
+    "lead_mql_denom": 2080,
+    "mql_sql": "449/720 (62%)",
+    "mql_sql_num": 449,
+    "mql_sql_denom": 720,
+    "lead_sql": "449/2080 (22%)",
+    "lead_sql_num": 449,
+    "lead_sql_denom": 2080
+  }
+}
