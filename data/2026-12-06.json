@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-07 20:55",
+  "summary": {
+    "total": 4,
+    "new_lead": 4,
+    "mql": 0,
+    "sql": 0,
+    "won": 0,
+    "lost_before_mql": 0,
+    "sales_lost": 0,
+    "lost_total": 0
+  },
+  "active_sdrs": 3,
+  "sdr_data": [
+    {
+      "name": "Igor Sapritonow",
+      "stats": {
+        "total": 2,
+        "new_lead": 2,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - g-commerce.online [DE] - 2026-12-06",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - zauberdergewuerze.de [DE] - 2026-12-06",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 535,
+        "total_mql": 160,
+        "lead_mql": "160/535 (30%)",
+        "lead_mql_num": 160,
+        "lead_mql_denom": 535,
+        "mql_sql": "90/160 (56%)",
+        "mql_sql_num": 90,
+        "mql_sql_denom": 160,
+        "lead_sql": "90/535 (17%)",
+        "lead_sql_num": 90,
+        "lead_sql_denom": 535
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 1,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - Hub Tp  [MARKET CODE] - 2026-12-06",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 343,
+        "total_mql": 136,
+        "lead_mql": "136/343 (40%)",
+        "lead_mql_num": 136,
+        "lead_mql_denom": 343,
+        "mql_sql": "92/136 (68%)",
+        "mql_sql_num": 92,
+        "mql_sql_denom": 136,
+        "lead_sql": "92/343 (27%)",
+        "lead_sql_num": 92,
+        "lead_sql_denom": 343
+      }
+    },
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 1,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - The Mobile Store [DE] - 2026-12-07",
+          "current_stage": "New Lead",
+          "stage_changes": [
+            "New Lead"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 660,
+        "total_mql": 232,
+        "lead_mql": "232/660 (35%)",
+        "lead_mql_num": 232,
+        "lead_mql_denom": 660,
+        "mql_sql": "144/232 (62%)",
+        "mql_sql_num": 144,
+        "mql_sql_denom": 232,
+        "lead_sql": "144/660 (22%)",
+        "lead_sql_num": 144,
+        "lead_sql_denom": 660
+      }
+    }
+  ],
+  "lost_reasons": [],
+  "conversions": {
+    "total_leads": 2098,
+    "total_mql": 726,
+    "lead_mql": "726/2098 (35%)",
+    "lead_mql_num": 726,
+    "lead_mql_denom": 2098,
+    "mql_sql": "454/726 (63%)",
+    "mql_sql_num": 454,
+    "mql_sql_denom": 726,
+    "lead_sql": "454/2098 (22%)",
+    "lead_sql_num": 454,
+    "lead_sql_denom": 2098
+  }
+}
