@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-11 00:27",
+  "summary": {
+    "total": 22,
+    "new_lead": 9,
+    "mql": 4,
+    "sql": 0,
+    "won": 0,
+    "lost_before_mql": 5,
+    "sales_lost": 2,
+    "lost_total": 7
+  },
+  "active_sdrs": 3,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 11,
+        "new_lead": 3,
+        "mql": 2,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 3,
+        "sales_lost": 1,
+        "lost_total": 4
+      },
+      "deals": [
+        {
+          "name": "SDR - Leef [DE] - 2026-12-09",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - JGV [DE] - 2026-12-09",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - aps-germany [DE] - 2026-12-10",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - sevenmedia.online [PK] - 2026-12-10",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Elite Supplements [UK] - 2026-12-09",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - dehua [DE] - 2026-12-09",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - info@boswellsiteworks [UK] - 2026-12-09",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - weldricks [UK] - 2026-12-10",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - B.Braun [PL] - 2026-11-05",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - novon professional [DE] - 2026-11-25",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - L&T  DE] - 2026-12-04",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - info@boswellsiteworks [UK] - 2026-12-09",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "to \"construction company\", niczego nie sprzedają"
+        },
+        {
+          "name": "SDR - B.Braun [PL] - 2026-11-05",
+          "lost_type": "Sales Lost",
+          "lost_reason": "No Business Need",
+          "lost_description": "Dane z rynku detalicznego praktycznie ich nie intersują (tzn. fajnie byłoby raz na kwartał zobaczyć kto sprzedaje, ale realnie nie jest to silna potrzeba + obecnie przechodzą duże zmiany w organizacji, prezes odchodzi na wcześniejszą emeryturę, rada będzie wybierać nowego w Q1/Q2). "
+        },
+        {
+          "name": "SDR - novon professional [DE] - 2026-11-25",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Try Later",
+          "lost_description": "nie teraz, w przyszłym roku najwcześniej"
+        },
+        {
+          "name": "SDR - L&T  DE] - 2026-12-04",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 675,
+        "total_mql": 234,
+        "lead_mql": "234/675 (35%)",
+        "lead_mql_num": 234,
+        "lead_mql_denom": 675,
+        "mql_sql": "144/234 (62%)",
+        "mql_sql_num": 144,
+        "mql_sql_denom": 234,
+        "lead_sql": "144/675 (21%)",
+        "lead_sql_num": 144,
+        "lead_sql_denom": 675
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 8,
+        "new_lead": 5,
+        "mql": 2,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 1,
+        "sales_lost": 0,
+        "lost_total": 1
+      },
+      "deals": [
+        {
+          "name": "SDR - iwogroup.pl [MARKET CODE] - 2026-12-10",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - greenfloor.pl [MARKET CODE] - 2026-12-09",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - ulnc.pl [MARKET CODE] - 2026-12-09",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - wiktorpardo@brilum.com [MARKET CODE] - 2026-12-10",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Forsage [PL] - 2026-12-10",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - laktech.pl [MARKET CODE] - 2026-12-10",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - miabox.pl [MARKET CODE] - 2026-12-04",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - SkiTeam [PL] - 2026-12-04",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - miabox.pl [MARKET CODE] - 2026-12-04",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Insufficient Functionality",
+          "lost_description": "Chciał monitorować po frazie na allegro, żeby były wszystkie produkty "
+        }
+      ],
+      "conversions": {
+        "total_leads": 373,
+        "total_mql": 146,
+        "lead_mql": "146/373 (39%)",
+        "lead_mql_num": 146,
+        "lead_mql_denom": 373,
+        "mql_sql": "96/146 (66%)",
+        "mql_sql_num": 96,
+        "mql_sql_denom": 146,
+        "lead_sql": "96/373 (26%)",
+        "lead_sql_num": 96,
+        "lead_sql_denom": 373
+      }
+    },
+    {
+      "name": "Igor Sapritonow",
+      "stats": {
+        "total": 3,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 1,
+        "sales_lost": 1,
+        "lost_total": 2
+      },
+      "deals": [
+        {
+          "name": "SDR - polymaker.com [MARKET CODE] - 2026-12-10",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - id-sol.fr [MARKET CODE] - 2026-12-04",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - kontaktor.hu [HU] - 2026-10-04",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - id-sol.fr [MARKET CODE] - 2026-12-04",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Language Barrier",
+          "lost_description": "mówi tylko po FR"
+        },
+        {
+          "name": "SDR - kontaktor.hu [HU] - 2026-10-04",
+          "lost_type": "Sales Lost",
+          "lost_reason": "No-show",
+          "lost_description": "stary temat, nie było prezki"
+        }
+      ],
+      "conversions": {
+        "total_leads": 557,
+        "total_mql": 166,
+        "lead_mql": "166/557 (30%)",
+        "lead_mql_num": 166,
+        "lead_mql_denom": 557,
+        "mql_sql": "98/166 (59%)",
+        "mql_sql_num": 98,
+        "mql_sql_denom": 166,
+        "lead_sql": "98/557 (18%)",
+        "lead_sql_num": 98,
+        "lead_sql_denom": 557
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Language Barrier",
+      "count": 1
+    },
+    {
+      "reason": "Was Only Checking",
+      "count": 1
+    },
+    {
+      "reason": "Insufficient Functionality",
+      "count": 1
+    },
+    {
+      "reason": "No-show",
+      "count": 1
+    },
+    {
+      "reason": "No Business Need",
+      "count": 1
+    },
+    {
+      "reason": "Try Later",
+      "count": 1
+    },
+    {
+      "reason": "Not Responding",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2167,
+    "total_mql": 749,
+    "lead_mql": "749/2167 (35%)",
+    "lead_mql_num": 749,
+    "lead_mql_denom": 2167,
+    "mql_sql": "471/749 (63%)",
+    "mql_sql_num": 471,
+    "mql_sql_denom": 749,
+    "lead_sql": "471/2167 (22%)",
+    "lead_sql_num": 471,
+    "lead_sql_denom": 2167
+  }
+}
