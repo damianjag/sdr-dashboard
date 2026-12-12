@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-12 00:40",
+  "generated_at": "2026-12-12 23:15",
   "summary": {
     "total": 26,
     "new_lead": 8,
@@ -35,6 +35,14 @@
           ]
         },
         {
+          "name": "SDR - gastromark.eu [MARKET CODE] - 2026-12-11",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
           "name": "SDR - noteboox.de [DE] - 2026-12-07",
           "current_stage": "Lost Before MQL",
           "stage_changes": [
@@ -46,14 +54,6 @@
           "current_stage": "Kwalka (SQL)",
           "stage_changes": [
             "Kwalka (SQL)"
-          ]
-        },
-        {
-          "name": "SDR - gastromark.eu [MARKET CODE] - 2026-12-11",
-          "current_stage": "In Progress",
-          "stage_changes": [
-            "New Lead",
-            "In Progress"
           ]
         },
         {
@@ -197,10 +197,13 @@
       },
       "deals": [
         {
-          "name": "SDR - dehua [DE] - 2026-12-09",
-          "current_stage": "Lost Before MQL",
+          "name": "SDR - Edco [NL] - 2026-12-11",
+          "current_stage": "MQL",
           "stage_changes": [
-            "Lost Before MQL"
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
           ]
         },
         {
@@ -212,13 +215,11 @@
           ]
         },
         {
-          "name": "SDR - Edco [NL] - 2026-12-11",
-          "current_stage": "MQL",
+          "name": "SDR - Aurelija  [LT] - 2026-12-11",
+          "current_stage": "In Progress",
           "stage_changes": [
             "New Lead",
-            "In Progress",
-            "SDR Call Scheduled",
-            "MQL"
+            "In Progress"
           ]
         },
         {
@@ -229,18 +230,17 @@
           ]
         },
         {
+          "name": "SDR - dehua [DE] - 2026-12-09",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
           "name": "SDR - Leef [DE] - 2026-12-09",
           "current_stage": "Kwalka (SQL)",
           "stage_changes": [
             "Kwalka (SQL)"
-          ]
-        },
-        {
-          "name": "SDR - Aurelija  [LT] - 2026-12-11",
-          "current_stage": "In Progress",
-          "stage_changes": [
-            "New Lead",
-            "In Progress"
           ]
         },
         {
@@ -306,6 +306,22 @@
       },
       "deals": [
         {
+          "name": "SDR - aniaholding.pl [MARKET CODE] - 2026-12-11",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - krystian  [MARKET CODE] - 2026-12-11",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
           "name": "SDR - [contact@dealavo.com] - markur02@gmail.com - 2026-12-11",
           "current_stage": "Lost Before MQL",
           "stage_changes": [
@@ -322,26 +338,10 @@
           ]
         },
         {
-          "name": "SDR - aniaholding.pl [MARKET CODE] - 2026-12-11",
-          "current_stage": "In Progress",
-          "stage_changes": [
-            "New Lead",
-            "In Progress"
-          ]
-        },
-        {
           "name": "SDR - tomgast.pl - Buyer Intent - 2026-11-26",
           "current_stage": "Sales Lost",
           "stage_changes": [
             "Sales Lost"
-          ]
-        },
-        {
-          "name": "SDR - krystian  [MARKET CODE] - 2026-12-11",
-          "current_stage": "In Progress",
-          "stage_changes": [
-            "New Lead",
-            "In Progress"
           ]
         }
       ],
@@ -402,17 +402,17 @@
       ],
       "lost_deals": [],
       "conversions": {
-        "total_leads": 548,
+        "total_leads": 546,
         "total_mql": 203,
-        "lead_mql": "203/548 (37%)",
+        "lead_mql": "203/546 (37%)",
         "lead_mql_num": 203,
-        "lead_mql_denom": 548,
+        "lead_mql_denom": 546,
         "mql_sql": "133/203 (66%)",
         "mql_sql_num": 133,
         "mql_sql_denom": 203,
-        "lead_sql": "133/548 (24%)",
+        "lead_sql": "133/546 (24%)",
         "lead_sql_num": 133,
-        "lead_sql_denom": 548
+        "lead_sql_denom": 546
       }
     }
   ],
@@ -447,16 +447,16 @@
     }
   ],
   "conversions": {
-    "total_leads": 2183,
+    "total_leads": 2181,
     "total_mql": 755,
-    "lead_mql": "755/2183 (35%)",
+    "lead_mql": "755/2181 (35%)",
     "lead_mql_num": 755,
-    "lead_mql_denom": 2183,
+    "lead_mql_denom": 2181,
     "mql_sql": "477/755 (63%)",
     "mql_sql_num": 477,
     "mql_sql_denom": 755,
-    "lead_sql": "477/2183 (22%)",
+    "lead_sql": "477/2181 (22%)",
     "lead_sql_num": 477,
-    "lead_sql_denom": 2183
+    "lead_sql_denom": 2181
   }
 }
