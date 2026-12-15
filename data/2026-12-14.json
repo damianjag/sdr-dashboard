@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-15 03:53",
+  "summary": {
+    "total": 36,
+    "new_lead": 8,
+    "mql": 6,
+    "sql": 5,
+    "won": 0,
+    "lost_before_mql": 14,
+    "sales_lost": 1,
+    "lost_total": 15
+  },
+  "active_sdrs": 3,
+  "sdr_data": [
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 17,
+        "new_lead": 4,
+        "mql": 3,
+        "sql": 3,
+        "won": 0,
+        "lost_before_mql": 6,
+        "sales_lost": 1,
+        "lost_total": 7
+      },
+      "deals": [
+        {
+          "name": "SDR - Dragon [PL] - 2026-12-14",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - ideepharm [PL] - 2026-12-14",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - int.pl [MARKET CODE] - 2026-12-13",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Intersport [PL] - 2026-11-05",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Davines [PL] - 2026-12-03",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - gn.group [PL] - 2026-11-14",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - SkiTeam [PL] - 2026-12-04",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Autopartner  [PL] - 2026-12-14",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - pcservice.pl [MARKET CODE] - 2026-12-12",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - niua.pl [MARKET CODE] - 2026-12-12",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - [contact@dealavo.com] - automatyzacje@maszynydopalet.pl - 2026-12-14",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - ulex.com.pl [MARKET CODE] - 2026-12-08",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - greenfloor.pl [MARKET CODE] - 2026-12-09",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - comel [PL] - 2026-12-07",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Rituals [PL] - 2026-12-08",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - kmietasbiuro [PL] - 2026-12-08",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - biuro@ekosentry.pl [MARKET CODE] - 2026-12-07",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - gn.group [PL] - 2026-11-14",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Try Later",
+          "lost_description": "Teraz nie mają przestrzeni, koniec roku, po 21 grudnia wszyscy idą na urlop. Umówiliśmy się na powrót do rozmów po 11 stycznia "
+        },
+        {
+          "name": "SDR - ulex.com.pl [MARKET CODE] - 2026-12-08",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - greenfloor.pl [MARKET CODE] - 2026-12-09",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Odpisali, że sobie radzą "
+        },
+        {
+          "name": "SDR - comel [PL] - 2026-12-07",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - Rituals [PL] - 2026-12-08",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - kmietasbiuro [PL] - 2026-12-08",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - biuro@ekosentry.pl [MARKET CODE] - 2026-12-07",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 387,
+        "total_mql": 150,
+        "lead_mql": "150/387 (39%)",
+        "lead_mql_num": 150,
+        "lead_mql_denom": 387,
+        "mql_sql": "99/150 (66%)",
+        "mql_sql_num": 99,
+        "mql_sql_denom": 150,
+        "lead_sql": "99/387 (26%)",
+        "lead_sql_num": 99,
+        "lead_sql_denom": 387
+      }
+    },
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 16,
+        "new_lead": 4,
+        "mql": 3,
+        "sql": 2,
+        "won": 0,
+        "lost_before_mql": 5,
+        "sales_lost": 0,
+        "lost_total": 5
+      },
+      "deals": [
+        {
+          "name": "SDR - Barco [BE] - 2026-12-11",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - aqua-pond24 [DE] - 2026-12-14",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Hoierup [DK] - 2026-12-13",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Gastromark [DE] - 2026-12-11",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Seilwelt [DE] - 2026-12-12",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - BOSCH [PL] - 2026-11-13",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Inter-Widex [PL] - 2026-12-14",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - novaedrop [UK] - 2026-12-12",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - pbwcreations [UK] - 2026-12-12",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Arbeitsschutzweb [DE] - 2026-12-14",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - j.mathis@mail.de [MARKET CODE] - 2026-12-13",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - sd-wh.de [MARKET CODE] - 2026-12-14",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "New Lead",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - weldricks [UK] - 2026-12-10",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Edco [NL] - 2026-12-11",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Robert Hannaby <info@vickys-nylons.de> - 2026-12-08",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - woodtrick [UA] - 2026-12-08",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - j.mathis@mail.de [MARKET CODE] - 2026-12-13",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "nie chciał powiedzieć, jakie ma potrzeby i co go interesuje. Po obejrzeniu radaru nie jest zainteresowany, ale porozmawia z kumplem i może wróci"
+        },
+        {
+          "name": "SDR - sd-wh.de [MARKET CODE] - 2026-12-14",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "bardzo zdecydowany brak zainteresowania"
+        },
+        {
+          "name": "SDR - weldricks [UK] - 2026-12-10",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Other",
+          "lost_description": "Michael Sheriff (msheriff@weldricks.co.uk) has opted out of Sales Email | One to One."
+        },
+        {
+          "name": "SDR - Robert Hannaby <info@vickys-nylons.de> - 2026-12-08",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - woodtrick [UA] - 2026-12-08",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 718,
+        "total_mql": 244,
+        "lead_mql": "244/718 (34%)",
+        "lead_mql_num": 244,
+        "lead_mql_denom": 718,
+        "mql_sql": "148/244 (61%)",
+        "mql_sql_num": 148,
+        "mql_sql_denom": 244,
+        "lead_sql": "148/718 (21%)",
+        "lead_sql_num": 148,
+        "lead_sql_denom": 718
+      }
+    },
+    {
+      "name": "Nieznany",
+      "stats": {
+        "total": 3,
+        "new_lead": 0,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 3,
+        "sales_lost": 0,
+        "lost_total": 3
+      },
+      "deals": [
+        {
+          "name": "SDR - serenitymists.co.uk [GB] - 2026-12-07",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - enrique@actuatedminds.com [GB] - 2026-12-05",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - flirtano.com [DE] - 2026-12-04",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - serenitymists.co.uk [GB] - 2026-12-07",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - enrique@actuatedminds.com [GB] - 2026-12-05",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - flirtano.com [DE] - 2026-12-04",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 550,
+        "total_mql": 165,
+        "lead_mql": "165/550 (30%)",
+        "lead_mql_num": 165,
+        "lead_mql_denom": 550,
+        "mql_sql": "102/165 (62%)",
+        "mql_sql_num": 102,
+        "mql_sql_denom": 165,
+        "lead_sql": "102/550 (19%)",
+        "lead_sql_num": 102,
+        "lead_sql_denom": 550
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Not Responding",
+      "count": 10
+    },
+    {
+      "reason": "Was Only Checking",
+      "count": 3
+    },
+    {
+      "reason": "Try Later",
+      "count": 1
+    },
+    {
+      "reason": "Other",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2200,
+    "total_mql": 762,
+    "lead_mql": "762/2200 (35%)",
+    "lead_mql_num": 762,
+    "lead_mql_denom": 2200,
+    "mql_sql": "483/762 (63%)",
+    "mql_sql_num": 483,
+    "mql_sql_denom": 762,
+    "lead_sql": "483/2200 (22%)",
+    "lead_sql_num": 483,
+    "lead_sql_denom": 2200
+  }
+}
