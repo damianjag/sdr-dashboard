@@ -1,9 +1,9 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-16 03:01",
+  "generated_at": "2026-12-16 18:10",
   "summary": {
-    "total": 34,
-    "new_lead": 10,
+    "total": 35,
+    "new_lead": 11,
     "mql": 6,
     "sql": 4,
     "won": 0,
@@ -16,8 +16,8 @@
     {
       "name": "Emilia Kazimierczak",
       "stats": {
-        "total": 19,
-        "new_lead": 5,
+        "total": 20,
+        "new_lead": 6,
         "mql": 2,
         "sql": 0,
         "won": 0,
@@ -26,31 +26,6 @@
         "lost_total": 11
       },
       "deals": [
-        {
-          "name": "SDR - Led-universum [DE] - Revisit - 2026-12-15",
-          "current_stage": "MQL",
-          "stage_changes": [
-            "New Lead",
-            "In Progress",
-            "SDR Call Scheduled",
-            "MQL"
-          ]
-        },
-        {
-          "name": "SDR - Gastromark [DE] - 2026-12-11",
-          "current_stage": "MQL",
-          "stage_changes": [
-            "MQL"
-          ]
-        },
-        {
-          "name": "SDR - ecomishop [DE] - 2026-12-15",
-          "current_stage": "In Progress",
-          "stage_changes": [
-            "New Lead",
-            "In Progress"
-          ]
-        },
         {
           "name": "SDR - beispiel [DE] - 2026-12-15",
           "current_stage": "In Progress",
@@ -68,10 +43,50 @@
           ]
         },
         {
+          "name": "SDR - ecomishop [DE] - 2026-12-15",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
           "name": "SDR - chi-enterprise.de [MARKET CODE] - 2026-12-14",
           "current_stage": "In Progress",
           "stage_changes": [
             "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - <office@artis-solutions.at> - 2026-12-15",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Daastore [AT] - 2026-12-15",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - Gastromark [DE] - 2026-12-11",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Led-universum [DE] - Revisit - 2026-12-15",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
           ]
         },
         {
@@ -102,14 +117,6 @@
           "stage_changes": [
             "In Progress",
             "Lost Before MQL"
-          ]
-        },
-        {
-          "name": "SDR - <office@artis-solutions.at> - 2026-12-15",
-          "current_stage": "In Progress",
-          "stage_changes": [
-            "New Lead",
-            "In Progress"
           ]
         },
         {
@@ -238,17 +245,17 @@
         }
       ],
       "conversions": {
-        "total_leads": 729,
+        "total_leads": 732,
         "total_mql": 250,
-        "lead_mql": "250/729 (34%)",
+        "lead_mql": "250/732 (34%)",
         "lead_mql_num": 250,
-        "lead_mql_denom": 729,
+        "lead_mql_denom": 732,
         "mql_sql": "150/250 (60%)",
         "mql_sql_num": 150,
         "mql_sql_denom": 250,
-        "lead_sql": "150/729 (21%)",
+        "lead_sql": "150/732 (20%)",
         "lead_sql_num": 150,
-        "lead_sql_denom": 729
+        "lead_sql_denom": 732
       }
     },
     {
@@ -265,7 +272,7 @@
       },
       "deals": [
         {
-          "name": "SDR - Bju Shop [PL] - 2026-12-15",
+          "name": "SDR - data.rocks (topestetic) [PL] - 2026-12-15",
           "current_stage": "MQL",
           "stage_changes": [
             "New Lead",
@@ -275,7 +282,15 @@
           ]
         },
         {
-          "name": "SDR - data.rocks (topestetic) [PL] - 2026-12-15",
+          "name": "SDR - meida.pl [MARKET CODE] - 2026-12-15",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - sklepmila [PL] - 2026-12-15",
           "current_stage": "MQL",
           "stage_changes": [
             "New Lead",
@@ -295,8 +310,32 @@
           ]
         },
         {
-          "name": "SDR - Bjeska [PL] - 2026-11-26",
+          "name": "SDR - Bju Shop [PL] - 2026-12-15",
           "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Dragon [PL] - 2026-12-14",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Uniphar [PL] - 2026-12-07",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Bjeska [PL] - 2026-11-26",
+          "current_stage": "Sales Lost",
           "stage_changes": [
             "Kwalka (SQL)"
           ]
@@ -309,42 +348,10 @@
           ]
         },
         {
-          "name": "SDR - Dragon [PL] - 2026-12-14",
-          "current_stage": "Kwalka (SQL)",
-          "stage_changes": [
-            "Kwalka (SQL)"
-          ]
-        },
-        {
-          "name": "SDR - sklepmila [PL] - 2026-12-15",
-          "current_stage": "MQL",
-          "stage_changes": [
-            "New Lead",
-            "In Progress",
-            "SDR Call Scheduled",
-            "MQL"
-          ]
-        },
-        {
           "name": "SDR - Geko [PL] - 2026-11-30",
           "current_stage": "Sales Lost",
           "stage_changes": [
             "Sales Lost"
-          ]
-        },
-        {
-          "name": "SDR - meida.pl [MARKET CODE] - 2026-12-15",
-          "current_stage": "In Progress",
-          "stage_changes": [
-            "New Lead",
-            "In Progress"
-          ]
-        },
-        {
-          "name": "SDR - Uniphar [PL] - 2026-12-07",
-          "current_stage": "Kwalka (SQL)",
-          "stage_changes": [
-            "Kwalka (SQL)"
           ]
         },
         {
@@ -422,17 +429,17 @@
         }
       ],
       "conversions": {
-        "total_leads": 393,
+        "total_leads": 398,
         "total_mql": 156,
-        "lead_mql": "156/393 (40%)",
+        "lead_mql": "156/398 (39%)",
         "lead_mql_num": 156,
-        "lead_mql_denom": 393,
+        "lead_mql_denom": 398,
         "mql_sql": "105/156 (67%)",
         "mql_sql_num": 105,
         "mql_sql_denom": 156,
-        "lead_sql": "105/393 (27%)",
+        "lead_sql": "105/398 (26%)",
         "lead_sql_num": 105,
-        "lead_sql_denom": 393
+        "lead_sql_denom": 398
       }
     }
   ],
@@ -459,16 +466,16 @@
     }
   ],
   "conversions": {
-    "total_leads": 2221,
-    "total_mql": 780,
-    "lead_mql": "780/2221 (35%)",
-    "lead_mql_num": 780,
-    "lead_mql_denom": 2221,
-    "mql_sql": "495/780 (63%)",
-    "mql_sql_num": 495,
-    "mql_sql_denom": 780,
-    "lead_sql": "495/2221 (22%)",
-    "lead_sql_num": 495,
-    "lead_sql_denom": 2221
+    "total_leads": 2232,
+    "total_mql": 784,
+    "lead_mql": "784/2232 (35%)",
+    "lead_mql_num": 784,
+    "lead_mql_denom": 2232,
+    "mql_sql": "497/784 (63%)",
+    "mql_sql_num": 497,
+    "mql_sql_denom": 784,
+    "lead_sql": "497/2232 (22%)",
+    "lead_sql_num": 497,
+    "lead_sql_denom": 2232
   }
 }
