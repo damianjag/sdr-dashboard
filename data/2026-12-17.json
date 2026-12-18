@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-18 14:10",
+  "summary": {
+    "total": 18,
+    "new_lead": 4,
+    "mql": 2,
+    "sql": 3,
+    "won": 1,
+    "lost_before_mql": 8,
+    "sales_lost": 1,
+    "lost_total": 9
+  },
+  "active_sdrs": 3,
+  "sdr_data": [
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 9,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 2,
+        "won": 0,
+        "lost_before_mql": 5,
+        "sales_lost": 1,
+        "lost_total": 6
+      },
+      "deals": [
+        {
+          "name": "SDR - kontakt@belvexsystems.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - niua.pl [MARKET CODE] - 2026-12-12",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - dahuatech.com [MARKET CODE] - 2026-12-16",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Autopartner  [PL] - 2026-12-14",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - sklepmila [PL] - 2026-12-15",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - data.rocks (topestetic) [PL] - 2026-12-15",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Wojciech Bota <w.bota@motohobby.pl> - 2026-12-02",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Adam Mroczka <a.mroczka@rarity.pl> - 2026-12-07",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - krystian  [MARKET CODE] - 2026-12-11",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - niua.pl [MARKET CODE] - 2026-12-12",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Try Later",
+          "lost_description": "teraz nic nie zrobią, próbować kontaktu w lutym"
+        },
+        {
+          "name": "SDR - dahuatech.com [MARKET CODE] - 2026-12-16",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Insufficient Functionality",
+          "lost_description": "potrzeby bestseller radaru "
+        },
+        {
+          "name": "SDR - sklepmila [PL] - 2026-12-15",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Insufficient Functionality",
+          "lost_description": "leadowi zależy na tym żeby móc odfiltrować oferty merchantów którym to Allegro samo obniżyło cenę i nie brać ich pod uwagę. Na ten moment nie miałem co pokazać. Temat do powrótu jak będziemy to mieli zaadresowane "
+        },
+        {
+          "name": "SDR - Wojciech Bota <w.bota@motohobby.pl> - 2026-12-02",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "Brak kontaktu "
+        },
+        {
+          "name": "SDR - Adam Mroczka <a.mroczka@rarity.pl> - 2026-12-07",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "Brak kontaktu "
+        },
+        {
+          "name": "SDR - krystian  [MARKET CODE] - 2026-12-11",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 406,
+        "total_mql": 160,
+        "lead_mql": "160/406 (39%)",
+        "lead_mql_num": 160,
+        "lead_mql_denom": 406,
+        "mql_sql": "113/160 (71%)",
+        "mql_sql_num": 113,
+        "mql_sql_denom": 160,
+        "lead_sql": "113/406 (28%)",
+        "lead_sql_num": 113,
+        "lead_sql_denom": 406
+      }
+    },
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 8,
+        "new_lead": 3,
+        "mql": 2,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 3,
+        "sales_lost": 0,
+        "lost_total": 3
+      },
+      "deals": [
+        {
+          "name": "SDR - Siebenrock [DE] - 2026-12-16",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Barco [BE] - 2026-12-11",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Webspice [BE] - 2026-12-17",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - brsplus24 [DE]",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Apteka.farm [PL] - 2026-12-03",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - zefvo.com [?] - 2026-12-16",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Aurelija  [LT] - 2026-12-11",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - filax.de [MARKET CODE] - 2026-12-10",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - zefvo.com [?] - 2026-12-16",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "błędne dane"
+        },
+        {
+          "name": "SDR - Aurelija  [LT] - 2026-12-11",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - filax.de [MARKET CODE] - 2026-12-10",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 742,
+        "total_mql": 258,
+        "lead_mql": "258/742 (35%)",
+        "lead_mql_num": 258,
+        "lead_mql_denom": 742,
+        "mql_sql": "157/258 (61%)",
+        "mql_sql_num": 157,
+        "mql_sql_denom": 258,
+        "lead_sql": "157/742 (21%)",
+        "lead_sql_num": 157,
+        "lead_sql_denom": 742
+      }
+    },
+    {
+      "name": "Nieznany",
+      "stats": {
+        "total": 1,
+        "new_lead": 0,
+        "mql": 0,
+        "sql": 0,
+        "won": 1,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - g-commerce.online [DE] - 2026-12-06",
+          "current_stage": "Sales Won",
+          "stage_changes": [
+            "Sales Won"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 551,
+        "total_mql": 169,
+        "lead_mql": "169/551 (31%)",
+        "lead_mql_num": 169,
+        "lead_mql_denom": 551,
+        "mql_sql": "104/169 (62%)",
+        "mql_sql_num": 104,
+        "mql_sql_denom": 169,
+        "lead_sql": "104/551 (19%)",
+        "lead_sql_num": 104,
+        "lead_sql_denom": 551
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Not Responding",
+      "count": 6
+    },
+    {
+      "reason": "Insufficient Functionality",
+      "count": 2
+    },
+    {
+      "reason": "Try Later",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2251,
+    "total_mql": 797,
+    "lead_mql": "797/2251 (35%)",
+    "lead_mql_num": 797,
+    "lead_mql_denom": 2251,
+    "mql_sql": "512/797 (64%)",
+    "mql_sql_num": 512,
+    "mql_sql_denom": 797,
+    "lead_sql": "512/2251 (23%)",
+    "lead_sql_num": 512,
+    "lead_sql_denom": 2251
+  }
+}
