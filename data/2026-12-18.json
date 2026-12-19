@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-19 13:26",
+  "summary": {
+    "total": 11,
+    "new_lead": 0,
+    "mql": 1,
+    "sql": 1,
+    "won": 0,
+    "lost_before_mql": 9,
+    "sales_lost": 0,
+    "lost_total": 9
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 6,
+        "new_lead": 0,
+        "mql": 1,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 4,
+        "sales_lost": 0,
+        "lost_total": 4
+      },
+      "deals": [
+        {
+          "name": "SDR - brsplus24 [DE]",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - Webspice [BE] - 2026-12-17",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Inter-Widex [PL] - 2026-12-14",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - novaedrop [UK] - 2026-12-12",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - pbwcreations [UK] - 2026-12-12",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Hoierup [DK] - 2026-12-13",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - Inter-Widex [PL] - 2026-12-14",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - novaedrop [UK] - 2026-12-12",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - pbwcreations [UK] - 2026-12-12",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - Hoierup [DK] - 2026-12-13",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 742,
+        "total_mql": 259,
+        "lead_mql": "259/742 (35%)",
+        "lead_mql_num": 259,
+        "lead_mql_denom": 742,
+        "mql_sql": "158/259 (61%)",
+        "mql_sql_num": 158,
+        "mql_sql_denom": 259,
+        "lead_sql": "158/742 (21%)",
+        "lead_sql_num": 158,
+        "lead_sql_denom": 742
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 5,
+        "new_lead": 0,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 5,
+        "sales_lost": 0,
+        "lost_total": 5
+      },
+      "deals": [
+        {
+          "name": "SDR - laktech.pl [MARKET CODE] - 2026-12-07",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - laktech.pl [MARKET CODE] - 2026-12-10",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - czaniecki [PL] - 2026-10-22",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - pcservice.pl [MARKET CODE] - 2026-12-12",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - int.pl [MARKET CODE] - 2026-12-13",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - laktech.pl [MARKET CODE] - 2026-12-07",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "nie będą płacić za takie narzędzie, żadnych pieniędzy "
+        },
+        {
+          "name": "SDR - laktech.pl [MARKET CODE] - 2026-12-10",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "nie będą płacić za takie narzędzie, żadnych pieniędzy "
+        },
+        {
+          "name": "SDR - czaniecki [PL] - 2026-10-22",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Try Later",
+          "lost_description": "Nie mają teraz czasu - marzec"
+        },
+        {
+          "name": "SDR - pcservice.pl [MARKET CODE] - 2026-12-12",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - int.pl [MARKET CODE] - 2026-12-13",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 406,
+        "total_mql": 160,
+        "lead_mql": "160/406 (39%)",
+        "lead_mql_num": 160,
+        "lead_mql_denom": 406,
+        "mql_sql": "113/160 (71%)",
+        "mql_sql_num": 113,
+        "mql_sql_denom": 160,
+        "lead_sql": "113/406 (28%)",
+        "lead_sql_num": 113,
+        "lead_sql_denom": 406
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Not Responding",
+      "count": 6
+    },
+    {
+      "reason": "Was Only Checking",
+      "count": 2
+    },
+    {
+      "reason": "Try Later",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2249,
+    "total_mql": 797,
+    "lead_mql": "797/2249 (35%)",
+    "lead_mql_num": 797,
+    "lead_mql_denom": 2249,
+    "mql_sql": "513/797 (64%)",
+    "mql_sql_num": 513,
+    "mql_sql_denom": 797,
+    "lead_sql": "513/2249 (23%)",
+    "lead_sql_num": 513,
+    "lead_sql_denom": 2249
+  }
+}
