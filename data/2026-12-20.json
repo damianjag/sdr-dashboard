@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-21 16:59",
+  "summary": {
+    "total": 1,
+    "new_lead": 1,
+    "mql": 0,
+    "sql": 0,
+    "won": 0,
+    "lost_before_mql": 0,
+    "sales_lost": 0,
+    "lost_total": 0
+  },
+  "active_sdrs": 1,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 1,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - X-System web [HU]",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 745,
+        "total_mql": 259,
+        "lead_mql": "259/745 (35%)",
+        "lead_mql_num": 259,
+        "lead_mql_denom": 745,
+        "mql_sql": "158/259 (61%)",
+        "mql_sql_num": 158,
+        "mql_sql_denom": 259,
+        "lead_sql": "158/745 (21%)",
+        "lead_sql_num": 158,
+        "lead_sql_denom": 745
+      }
+    }
+  ],
+  "lost_reasons": [],
+  "conversions": {
+    "total_leads": 2249,
+    "total_mql": 796,
+    "lead_mql": "796/2249 (35%)",
+    "lead_mql_num": 796,
+    "lead_mql_denom": 2249,
+    "mql_sql": "512/796 (64%)",
+    "mql_sql_num": 512,
+    "mql_sql_denom": 796,
+    "lead_sql": "512/2249 (23%)",
+    "lead_sql_num": 512,
+    "lead_sql_denom": 2249
+  }
+}
