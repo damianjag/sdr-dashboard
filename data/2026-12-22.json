@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-23 15:00",
+  "summary": {
+    "total": 29,
+    "new_lead": 5,
+    "mql": 1,
+    "sql": 1,
+    "won": 0,
+    "lost_before_mql": 23,
+    "sales_lost": 2,
+    "lost_total": 25
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 16,
+        "new_lead": 5,
+        "mql": 1,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 12,
+        "sales_lost": 1,
+        "lost_total": 13
+      },
+      "deals": [
+        {
+          "name": "SDR - kontaktor.hu [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - zdrowysklep24.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Blackout [PL] - 2026-11-01",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Adam Andrzejewski <Adam.Andrzejewski@rywal.com.pl> - 2026-09-23",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - kontakt@belvexsystems.pl [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - SPORT 2002 [PL]",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Krzysztof Węgrowski [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Greiton [PL] - 2026-12-14",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - [contact@dealavo.com] - kontakt@pomaranczowasowa.pl - 2026-12-22",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - semex [PL] - 2026-10-23",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Pan-elektronik [PL] - 2026-11-10",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - plodni.com [MARKET CODE] - 2026-12-11",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - meida.pl [MARKET CODE] - 2026-12-15",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - cebulowegranie.pl [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - gdd [PL] - 2026-11-24",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Phoenix Contact - 19.10.2026 - 2026-10-19",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - Blackout [PL] - 2026-11-01",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Try Later",
+          "lost_description": "Próbować kontaktu w styczniu "
+        },
+        {
+          "name": "SDR - Adam Andrzejewski <Adam.Andrzejewski@rywal.com.pl> - 2026-09-23",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "Przestał się odzywać "
+        },
+        {
+          "name": "SDR - kontakt@belvexsystems.pl [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "sprzedają na allegro, tylko sprawdzał, jak będzie zainteresowny to do nas wróci "
+        },
+        {
+          "name": "SDR - Krzysztof Węgrowski [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Straszy Pan co był na webianrze, planuje monitorować, ale na nic nie umiał odpowiedzieć"
+        },
+        {
+          "name": "SDR - Greiton [PL] - 2026-12-14",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "Brak kontaktu "
+        },
+        {
+          "name": "SDR - [contact@dealavo.com] - kontakt@pomaranczowasowa.pl - 2026-12-22",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Teraz mają młyn, mam dzwonić po nowym roku, próbować ich umówić na prezke "
+        },
+        {
+          "name": "SDR - semex [PL] - 2026-10-23",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "sprawdzał z ciekawości, nie jest decyzyjny, teraz na nic się nie zdecydują, można w połowie stycznia się odezwać "
+        },
+        {
+          "name": "SDR - Pan-elektronik [PL] - 2026-11-10",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Usłyszał bestseller radar i sie rozłączył "
+        },
+        {
+          "name": "SDR - plodni.com [MARKET CODE] - 2026-12-11",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Price Too High",
+          "lost_description": "Odświeżanie co 1/3/6 godzin jest dla nich kluczowe, nie interesuje ich standardowe odświeżanie, jak powiedziałem że będzie to kosztować klika tysięcy to powiedział, że ma korzystniejszą ofertę "
+        },
+        {
+          "name": "SDR - meida.pl [MARKET CODE] - 2026-12-15",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Other",
+          "lost_description": "transport i logistyka "
+        },
+        {
+          "name": "SDR - cebulowegranie.pl [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Posiada e-sklep z kodami aktywacyjnymi na steam i xbox, interesuje go sam monitoring na allegro, myślał, że od razu dostanie demo. Można się odezwać po nowym roku, musi sie zastanowić "
+        },
+        {
+          "name": "SDR - gdd [PL] - 2026-11-24",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "zmieniły się priorytety firmy - nie są zainteresowani "
+        },
+        {
+          "name": "SDR - Phoenix Contact - 19.10.2026 - 2026-10-19",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Try Later",
+          "lost_description": "dalej zainteresowany ale niestety koniec roku nie pomaga, od listopada nie udało się ogarnąć sensownie prezentacji. Umówiony powrót do rozmów na 11 stycznia. "
+        }
+      ],
+      "conversions": {
+        "total_leads": 422,
+        "total_mql": 163,
+        "lead_mql": "163/422 (39%)",
+        "lead_mql_num": 163,
+        "lead_mql_denom": 422,
+        "mql_sql": "114/163 (70%)",
+        "mql_sql_num": 114,
+        "mql_sql_denom": 163,
+        "lead_sql": "114/422 (27%)",
+        "lead_sql_num": 114,
+        "lead_sql_denom": 422
+      }
+    },
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 13,
+        "new_lead": 0,
+        "mql": 0,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 11,
+        "sales_lost": 1,
+        "lost_total": 12
+      },
+      "deals": [
+        {
+          "name": "SDR - Direzione Arkad srl <direzione@arkadsrl.com> - 2026-07-22",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - safetyworkwear.pl [MARKET CODE] - 2026-12-01",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Apteka.farm [PL] - 2026-12-03",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - DF Automotive [DE] - 2026-05-20",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Hanse-home [DE] - 2026-11-03",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Led-universum [DE] - Revisit - 2026-12-15",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - Salt Camping [DE] - 2026-04-09",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Memo [DE] - Click From Mailing - 2026-11-03",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - nexgencomp [PL] - 2026-12-02",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - xox.de [MARKET CODE] - 2026-12-03",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Lena Lighting [PL] - 2026-11-29",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Cooldigital [ES] - 2026-12-16",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Daastore [AT] - 2026-12-15",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - Direzione Arkad srl <direzione@arkadsrl.com> - 2026-07-22",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "po nowym roku próbować "
+        },
+        {
+          "name": "SDR - safetyworkwear.pl [MARKET CODE] - 2026-12-01",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "Brak kontaktu "
+        },
+        {
+          "name": "SDR - DF Automotive [DE] - 2026-05-20",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "wrócić w przerwie świątecznej "
+        },
+        {
+          "name": "SDR - Hanse-home [DE] - 2026-11-03",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "wrócić w przerwie świątecznej "
+        },
+        {
+          "name": "SDR - Led-universum [DE] - Revisit - 2026-12-15",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Does Not Have Time",
+          "lost_description": "temat spoko, ale po przerwie świątecznej mają zaplanowane urlopy więc do rozmów wracamy najwcześniej przełom stycznia i lutego"
+        },
+        {
+          "name": "SDR - Salt Camping [DE] - 2026-04-09",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "stary temat, wiecznie przekładane spotkanie, ostatnie próby kontaktu to sekretarka AI. Ping na nowy rok. "
+        },
+        {
+          "name": "SDR - Memo [DE] - Click From Mailing - 2026-11-03",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "brak kontaktu od listopada - ustawiony ping na nowy rok "
+        },
+        {
+          "name": "SDR - nexgencomp [PL] - 2026-12-02",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "brak kontaktu "
+        },
+        {
+          "name": "SDR - xox.de [MARKET CODE] - 2026-12-03",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": "brak kontaktu pomimo prób "
+        },
+        {
+          "name": "SDR - Lena Lighting [PL] - 2026-11-29",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "produkty, które go interesują nie mają podanych cen, wszystko jest w formie zapytań ofertowych "
+        },
+        {
+          "name": "SDR - Cooldigital [ES] - 2026-12-16",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - Daastore [AT] - 2026-12-15",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 738,
+        "total_mql": 260,
+        "lead_mql": "260/738 (35%)",
+        "lead_mql_num": 260,
+        "lead_mql_denom": 738,
+        "mql_sql": "158/260 (61%)",
+        "mql_sql_num": 158,
+        "mql_sql_denom": 260,
+        "lead_sql": "158/738 (21%)",
+        "lead_sql_num": 158,
+        "lead_sql_denom": 738
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Not Responding",
+      "count": 12
+    },
+    {
+      "reason": "Was Only Checking",
+      "count": 8
+    },
+    {
+      "reason": "Try Later",
+      "count": 2
+    },
+    {
+      "reason": "Price Too High",
+      "count": 1
+    },
+    {
+      "reason": "Other",
+      "count": 1
+    },
+    {
+      "reason": "Does Not Have Time",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2262,
+    "total_mql": 800,
+    "lead_mql": "800/2262 (35%)",
+    "lead_mql_num": 800,
+    "lead_mql_denom": 2262,
+    "mql_sql": "513/800 (64%)",
+    "mql_sql_num": 513,
+    "mql_sql_denom": 800,
+    "lead_sql": "513/2262 (23%)",
+    "lead_sql_num": 513,
+    "lead_sql_denom": 2262
+  }
+}
