@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-24 14:58",
+  "summary": {
+    "total": 5,
+    "new_lead": 3,
+    "mql": 0,
+    "sql": 1,
+    "won": 0,
+    "lost_before_mql": 0,
+    "sales_lost": 1,
+    "lost_total": 1
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 3,
+        "new_lead": 3,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - mezoni.hu [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - wisp.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - trendkominki.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 425,
+        "total_mql": 163,
+        "lead_mql": "163/425 (38%)",
+        "lead_mql_num": 163,
+        "lead_mql_denom": 425,
+        "mql_sql": "114/163 (70%)",
+        "mql_sql_num": 114,
+        "mql_sql_denom": 163,
+        "lead_sql": "114/425 (27%)",
+        "lead_sql_num": 114,
+        "lead_sql_denom": 425
+      }
+    },
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 2,
+        "new_lead": 0,
+        "mql": 0,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 1,
+        "lost_total": 1
+      },
+      "deals": [
+        {
+          "name": "SDR - werk80 [DE]",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - X-System web [HU]",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - werk80 [DE]",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Try Later",
+          "lost_description": "Esklep będzie startował na przełomie kwietnia i maja i wtedy mamy się przypomnieć"
+        }
+      ],
+      "conversions": {
+        "total_leads": 738,
+        "total_mql": 260,
+        "lead_mql": "260/738 (35%)",
+        "lead_mql_num": 260,
+        "lead_mql_denom": 738,
+        "mql_sql": "159/260 (61%)",
+        "mql_sql_num": 159,
+        "mql_sql_denom": 260,
+        "lead_sql": "159/738 (22%)",
+        "lead_sql_num": 159,
+        "lead_sql_denom": 738
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Try Later",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2266,
+    "total_mql": 801,
+    "lead_mql": "801/2266 (35%)",
+    "lead_mql_num": 801,
+    "lead_mql_denom": 2266,
+    "mql_sql": "514/801 (64%)",
+    "mql_sql_num": 514,
+    "mql_sql_denom": 801,
+    "lead_sql": "514/2266 (23%)",
+    "lead_sql_num": 514,
+    "lead_sql_denom": 2266
+  }
+}
