@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-28 17:59",
+  "summary": {
+    "total": 4,
+    "new_lead": 4,
+    "mql": 0,
+    "sql": 0,
+    "won": 0,
+    "lost_before_mql": 0,
+    "sales_lost": 0,
+    "lost_total": 0
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 2,
+        "new_lead": 2,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - snta.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - Damian Martofel [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 431,
+        "total_mql": 164,
+        "lead_mql": "164/431 (38%)",
+        "lead_mql_num": 164,
+        "lead_mql_denom": 431,
+        "mql_sql": "115/164 (70%)",
+        "mql_sql_num": 115,
+        "mql_sql_denom": 164,
+        "lead_sql": "115/431 (27%)",
+        "lead_sql_num": 115,
+        "lead_sql_denom": 431
+      }
+    },
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 2,
+        "new_lead": 2,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - Michael kucun  [BE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - cradys [DE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 744,
+        "total_mql": 259,
+        "lead_mql": "259/744 (35%)",
+        "lead_mql_num": 259,
+        "lead_mql_denom": 744,
+        "mql_sql": "159/259 (61%)",
+        "mql_sql_num": 159,
+        "mql_sql_denom": 259,
+        "lead_sql": "159/744 (21%)",
+        "lead_sql_num": 159,
+        "lead_sql_denom": 744
+      }
+    }
+  ],
+  "lost_reasons": [],
+  "conversions": {
+    "total_leads": 2276,
+    "total_mql": 803,
+    "lead_mql": "803/2276 (35%)",
+    "lead_mql_num": 803,
+    "lead_mql_denom": 2276,
+    "mql_sql": "516/803 (64%)",
+    "mql_sql_num": 516,
+    "mql_sql_denom": 803,
+    "lead_sql": "516/2276 (23%)",
+    "lead_sql_num": 516,
+    "lead_sql_denom": 2276
+  }
+}
