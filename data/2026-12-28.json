@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-29 15:53",
+  "summary": {
+    "total": 17,
+    "new_lead": 4,
+    "mql": 2,
+    "sql": 1,
+    "won": 0,
+    "lost_before_mql": 2,
+    "sales_lost": 0,
+    "lost_total": 2
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 9,
+        "new_lead": 2,
+        "mql": 1,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 0,
+        "sales_lost": 0,
+        "lost_total": 0
+      },
+      "deals": [
+        {
+          "name": "SDR - Michael kucun  [BE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Dotmail [DE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - So Ja Ja [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - acebote [UK]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - Sidario [PL]",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - cradys [DE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Ilvehim  [DE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - frenchoriental [UK]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Siebenrock [DE] - 2026-12-16",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        }
+      ],
+      "lost_deals": [],
+      "conversions": {
+        "total_leads": 745,
+        "total_mql": 261,
+        "lead_mql": "261/745 (35%)",
+        "lead_mql_num": 261,
+        "lead_mql_denom": 745,
+        "mql_sql": "160/261 (61%)",
+        "mql_sql_num": 160,
+        "mql_sql_denom": 261,
+        "lead_sql": "160/745 (21%)",
+        "lead_sql_num": 160,
+        "lead_sql_denom": 745
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 8,
+        "new_lead": 2,
+        "mql": 1,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 2,
+        "sales_lost": 0,
+        "lost_total": 2
+      },
+      "deals": [
+        {
+          "name": "SDR - awbike24 [PL] - 26/03/2026 - 2026-12-28",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - snta.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - malizy.com.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - Damian Martofel [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - 13p.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - gmai.com [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Robert Chabura [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - uspio.ltd [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - Robert Chabura [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Sprzedaję na allegeo, korzysta z darmowego pakietu, nie chce sie na nic umawiać, jak będzie zainteresowany to sam sie do nas zgłosi "
+        },
+        {
+          "name": "SDR - uspio.ltd [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Powiedziała, że nie jest zainteresowana i się rozłączyła "
+        }
+      ],
+      "conversions": {
+        "total_leads": 434,
+        "total_mql": 166,
+        "lead_mql": "166/434 (38%)",
+        "lead_mql_num": 166,
+        "lead_mql_denom": 434,
+        "mql_sql": "116/166 (70%)",
+        "mql_sql_num": 116,
+        "mql_sql_denom": 166,
+        "lead_sql": "116/434 (27%)",
+        "lead_sql_num": 116,
+        "lead_sql_denom": 434
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Was Only Checking",
+      "count": 2
+    }
+  ],
+  "conversions": {
+    "total_leads": 2280,
+    "total_mql": 807,
+    "lead_mql": "807/2280 (35%)",
+    "lead_mql_num": 807,
+    "lead_mql_denom": 2280,
+    "mql_sql": "518/807 (64%)",
+    "mql_sql_num": 518,
+    "mql_sql_denom": 807,
+    "lead_sql": "518/2280 (23%)",
+    "lead_sql_num": 518,
+    "lead_sql_denom": 2280
+  }
+}
