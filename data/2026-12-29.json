@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-30 15:24",
+  "summary": {
+    "total": 22,
+    "new_lead": 10,
+    "mql": 2,
+    "sql": 2,
+    "won": 1,
+    "lost_before_mql": 4,
+    "sales_lost": 4,
+    "lost_total": 8
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 16,
+        "new_lead": 9,
+        "mql": 2,
+        "sql": 1,
+        "won": 1,
+        "lost_before_mql": 2,
+        "sales_lost": 2,
+        "lost_total": 4
+      },
+      "deals": [
+        {
+          "name": "SDR - Mictrotech [PL]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - apolo77 [CZ]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Babyliss [PL]",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - david@cckfc [UK]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - consuMED GmbH & Co [DE] - 2026-12-29",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - erb.de webinar video [DE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Zelda Group [IT]",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - \"Contact | ScubaShack\" <Contact@scubashack.nl> - 2026-12-29",
+          "current_stage": "SDR Call Scheduled",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled"
+          ]
+        },
+        {
+          "name": "SDR - acebote [UK]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - premiumXL [DE] - 2026-12-29",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Sidario [PL]",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - alltech-interactive [PL] - 2026-10-20",
+          "current_stage": "Sales Won",
+          "stage_changes": [
+            "Sales Won"
+          ]
+        },
+        {
+          "name": "SDR - Travelesimka [PL] - 2026-11-20",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - mega-einkaufsparadies.de [DE] - 2026-11-09",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - blockeria [DE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Rare-vintage-and-more [DE] - 2026-12-21",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - Travelesimka [PL] - 2026-11-20",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Try Later",
+          "lost_description": "Nie doszło do spotkania, mamy wrócić do rozmów w styczniu"
+        },
+        {
+          "name": "SDR - mega-einkaufsparadies.de [DE] - 2026-11-09",
+          "lost_type": "Sales Lost",
+          "lost_reason": "No-show",
+          "lost_description": "Trzeci raz nie przychodzi na przekładaną prezkę."
+        },
+        {
+          "name": "SDR - blockeria [DE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - Rare-vintage-and-more [DE] - 2026-12-21",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 754,
+        "total_mql": 264,
+        "lead_mql": "264/754 (35%)",
+        "lead_mql_num": 264,
+        "lead_mql_denom": 754,
+        "mql_sql": "162/264 (61%)",
+        "mql_sql_num": 162,
+        "mql_sql_denom": 264,
+        "lead_sql": "162/754 (21%)",
+        "lead_sql_num": 162,
+        "lead_sql_denom": 754
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 6,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 2,
+        "sales_lost": 2,
+        "lost_total": 4
+      },
+      "deals": [
+        {
+          "name": "SDR - malizy.com.pl [MARKET CODE]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - mxlife [PL] - 2026-12-01",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - digitalforce4retail.com [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Rowery-colex [PL] - 2026-11-26",
+          "current_stage": "Sales Lost",
+          "stage_changes": [
+            "Sales Lost"
+          ]
+        },
+        {
+          "name": "SDR - gmai.com [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - aniaholding [PL] - 2026-12-11",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - mxlife [PL] - 2026-12-01",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Insufficient Functionality",
+          "lost_description": "Jak będziemy mieli już filtorwanie danych po: liczbie transakcji z Allegro,  czasie dostawy to mam się zgłsoić, umówić spotkanie na ich dancyh, dopóki tego nie ma produkcyjnie nie będą zainteresowni bo dzisiejszy standard monitoringu Allegro nie rozwiązuje ich problemów "
+        },
+        {
+          "name": "SDR - digitalforce4retail.com [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "nie chciał rozmawiać, nie chciał się umówić na meeta, feedbacku tez nie poda. Zna nasze narzędzie."
+        },
+        {
+          "name": "SDR - Rowery-colex [PL] - 2026-11-26",
+          "lost_type": "Sales Lost",
+          "lost_reason": "Does Not Have Time",
+          "lost_description": "Nie doszło do spotkania. Chory był, ma dużo zaległości i nie da rady się spotkać, prosił o kontakt po 20 stycznia, wtedy dopiero uda sie wybrać nowy termin prezentacji "
+        },
+        {
+          "name": "SDR - gmai.com [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Incorrect Data",
+          "lost_description": "Błędny numer telefonu i błędny mail "
+        }
+      ],
+      "conversions": {
+        "total_leads": 435,
+        "total_mql": 166,
+        "lead_mql": "166/435 (38%)",
+        "lead_mql_num": 166,
+        "lead_mql_denom": 435,
+        "mql_sql": "117/166 (70%)",
+        "mql_sql_num": 117,
+        "mql_sql_denom": 166,
+        "lead_sql": "117/435 (27%)",
+        "lead_sql_num": 117,
+        "lead_sql_denom": 435
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Not Responding",
+      "count": 2
+    },
+    {
+      "reason": "Insufficient Functionality",
+      "count": 1
+    },
+    {
+      "reason": "Was Only Checking",
+      "count": 1
+    },
+    {
+      "reason": "Does Not Have Time",
+      "count": 1
+    },
+    {
+      "reason": "Incorrect Data",
+      "count": 1
+    },
+    {
+      "reason": "Try Later",
+      "count": 1
+    },
+    {
+      "reason": "No-show",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2291,
+    "total_mql": 811,
+    "lead_mql": "811/2291 (35%)",
+    "lead_mql_num": 811,
+    "lead_mql_denom": 2291,
+    "mql_sql": "522/811 (64%)",
+    "mql_sql_num": 522,
+    "mql_sql_denom": 811,
+    "lead_sql": "522/2291 (23%)",
+    "lead_sql_num": 522,
+    "lead_sql_denom": 2291
+  }
+}
