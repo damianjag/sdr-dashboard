@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-31 15:32",
+  "summary": {
+    "total": 16,
+    "new_lead": 6,
+    "mql": 5,
+    "sql": 2,
+    "won": 0,
+    "lost_before_mql": 4,
+    "sales_lost": 0,
+    "lost_total": 4
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 12,
+        "new_lead": 6,
+        "mql": 5,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 1,
+        "sales_lost": 0,
+        "lost_total": 1
+      },
+      "deals": [
+        {
+          "name": "SDR - Rinokor <info@rinokor.hu> - 2026-12-30",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Depozitul de Criogenati [RO]  - 2026-12-30",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - patek [PL]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - tech2globe [IN]",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Emonta Pharma [AT]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead"
+          ]
+        },
+        {
+          "name": "SDR - Mictrotech [PL]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Babyliss [PL]",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "In Progress",
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - david@cckfc [UK]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Mezoni [HU]",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - consuMED GmbH & Co [DE] - 2026-12-29",
+          "current_stage": "MQL",
+          "stage_changes": [
+            "SDR Call Scheduled",
+            "MQL"
+          ]
+        },
+        {
+          "name": "SDR - Jan Skopovy jr <jan@ddfu.org> - 2026-12-30",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "New Lead",
+            "In Progress",
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - premiumXL [DE] - 2026-12-29",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - Jan Skopovy jr <jan@ddfu.org> - 2026-12-30",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "zupełnie nie tego szukał - bardziej chodzi mu o widoczność na Googlu"
+        }
+      ],
+      "conversions": {
+        "total_leads": 760,
+        "total_mql": 268,
+        "lead_mql": "268/760 (35%)",
+        "lead_mql_num": 268,
+        "lead_mql_denom": 760,
+        "mql_sql": "163/268 (61%)",
+        "mql_sql_num": 163,
+        "mql_sql_denom": 268,
+        "lead_sql": "163/760 (21%)",
+        "lead_sql_num": 163,
+        "lead_sql_denom": 760
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 4,
+        "new_lead": 0,
+        "mql": 0,
+        "sql": 1,
+        "won": 0,
+        "lost_before_mql": 3,
+        "sales_lost": 0,
+        "lost_total": 3
+      },
+      "deals": [
+        {
+          "name": "SDR - kontaktor.hu [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - Damian Martofel [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        },
+        {
+          "name": "SDR - SPORT 2002 [PL]",
+          "current_stage": "Kwalka (SQL)",
+          "stage_changes": [
+            "Kwalka (SQL)"
+          ]
+        },
+        {
+          "name": "SDR - zdrowysklep24.pl [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - kontaktor.hu [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        },
+        {
+          "name": "SDR - Damian Martofel [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Was Only Checking",
+          "lost_description": "Lead z buildera - \"na ten moment nie potrzebujemy kontaktu\""
+        },
+        {
+          "name": "SDR - zdrowysklep24.pl [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 435,
+        "total_mql": 166,
+        "lead_mql": "166/435 (38%)",
+        "lead_mql_num": 166,
+        "lead_mql_denom": 435,
+        "mql_sql": "118/166 (71%)",
+        "mql_sql_num": 118,
+        "mql_sql_denom": 166,
+        "lead_sql": "118/435 (27%)",
+        "lead_sql_num": 118,
+        "lead_sql_denom": 435
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Not Responding",
+      "count": 2
+    },
+    {
+      "reason": "Was Only Checking",
+      "count": 2
+    }
+  ],
+  "conversions": {
+    "total_leads": 2296,
+    "total_mql": 814,
+    "lead_mql": "814/2296 (35%)",
+    "lead_mql_num": 814,
+    "lead_mql_denom": 2296,
+    "mql_sql": "524/814 (64%)",
+    "mql_sql_num": 524,
+    "mql_sql_denom": 814,
+    "lead_sql": "524/2296 (23%)",
+    "lead_sql_num": 524,
+    "lead_sql_denom": 2296
+  }
+}
