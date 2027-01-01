@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2027-01-01 15:57",
+  "summary": {
+    "total": 6,
+    "new_lead": 1,
+    "mql": 0,
+    "sql": 0,
+    "won": 1,
+    "lost_before_mql": 2,
+    "sales_lost": 0,
+    "lost_total": 2
+  },
+  "active_sdrs": 2,
+  "sdr_data": [
+    {
+      "name": "Emilia Kazimierczak",
+      "stats": {
+        "total": 4,
+        "new_lead": 1,
+        "mql": 0,
+        "sql": 0,
+        "won": 0,
+        "lost_before_mql": 1,
+        "sales_lost": 0,
+        "lost_total": 1
+      },
+      "deals": [
+        {
+          "name": "SDR - agmatmeble [PL]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "New Lead",
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - Emonta Pharma [AT]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - patek [PL]",
+          "current_stage": "In Progress",
+          "stage_changes": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "SDR - apolo77 [CZ]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - apolo77 [CZ]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Other",
+          "lost_description": "Michal Nettel has opted out of all communications."
+        }
+      ],
+      "conversions": {
+        "total_leads": 761,
+        "total_mql": 268,
+        "lead_mql": "268/761 (35%)",
+        "lead_mql_num": 268,
+        "lead_mql_denom": 761,
+        "mql_sql": "163/268 (61%)",
+        "mql_sql_num": 163,
+        "mql_sql_denom": 268,
+        "lead_sql": "163/761 (21%)",
+        "lead_sql_num": 163,
+        "lead_sql_denom": 761
+      }
+    },
+    {
+      "name": "Kamil Oleksiak",
+      "stats": {
+        "total": 2,
+        "new_lead": 0,
+        "mql": 0,
+        "sql": 0,
+        "won": 1,
+        "lost_before_mql": 1,
+        "sales_lost": 0,
+        "lost_total": 1
+      },
+      "deals": [
+        {
+          "name": "SDR - ASAN [PL] - 2026-10-09",
+          "current_stage": "Sales Won",
+          "stage_changes": [
+            "Sales Won"
+          ]
+        },
+        {
+          "name": "SDR - trendkominki.pl [MARKET CODE]",
+          "current_stage": "Lost Before MQL",
+          "stage_changes": [
+            "Lost Before MQL"
+          ]
+        }
+      ],
+      "lost_deals": [
+        {
+          "name": "SDR - trendkominki.pl [MARKET CODE]",
+          "lost_type": "Lost Before MQL",
+          "lost_reason": "Not Responding",
+          "lost_description": ""
+        }
+      ],
+      "conversions": {
+        "total_leads": 435,
+        "total_mql": 166,
+        "lead_mql": "166/435 (38%)",
+        "lead_mql_num": 166,
+        "lead_mql_denom": 435,
+        "mql_sql": "118/166 (71%)",
+        "mql_sql_num": 118,
+        "mql_sql_denom": 166,
+        "lead_sql": "118/435 (27%)",
+        "lead_sql_num": 118,
+        "lead_sql_denom": 435
+      }
+    }
+  ],
+  "lost_reasons": [
+    {
+      "reason": "Other",
+      "count": 1
+    },
+    {
+      "reason": "Not Responding",
+      "count": 1
+    }
+  ],
+  "conversions": {
+    "total_leads": 2300,
+    "total_mql": 815,
+    "lead_mql": "815/2300 (35%)",
+    "lead_mql_num": 815,
+    "lead_mql_denom": 2300,
+    "mql_sql": "525/815 (64%)",
+    "mql_sql_num": 525,
+    "mql_sql_denom": 815,
+    "lead_sql": "525/2300 (23%)",
+    "lead_sql_num": 525,
+    "lead_sql_denom": 2300
+  }
+}
